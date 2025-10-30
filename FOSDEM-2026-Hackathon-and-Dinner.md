@@ -4,7 +4,7 @@ You don't need to add your email address here, but if you don't, please make sur
 
 # Hackathon (Friday, 30 Jan)
 
-NOTE: Full name required, and entries can be added until January 25th latest due to office access policies.
+NOTE: Due to office access policies, your full name is required, and entries can be added until January 25th.
 
 - Mechiel Lukkien, mechiel@ueber.net
 - Arnt Gulbrandsen, arnt@gulbrandsen.priv.no
