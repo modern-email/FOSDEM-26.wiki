@@ -1,6 +1,6 @@
-Interested in joining the FOSDEM 2026 Hackathon (Friday, day before FOSDEM, 30 Jan), and/or the dinner on Saturday (31 Jan)? Add your name to the list, and optionally send us a message with some more information. If you have any questions, contact us! See the README in the repository for contact information.
+Interested in joining the FOSDEM 2026 Hackathon and/or the dinner? Add your name to the list, and optionally send us a message with some more information. If you have any questions, contact us! See the README in the repository for contact information.
 
-You don't need to add your email address here, but if you don't, please contact the team so we have a way to reach you!
+You don't need to add your email address here, but if you don't, please make sure the organizing team knows how to reach you!
 
 # Hackathon (Friday, 30 Jan)
 
