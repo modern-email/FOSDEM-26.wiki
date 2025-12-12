@@ -8,6 +8,7 @@ NOTE: Due to office access policies, your full name is required, and entries can
 
 - Mechiel Lukkien, mechiel@ueber.net
 - Arnt Gulbrandsen, arnt@gulbrandsen.priv.no
+- Ben Bucksch
 - ... (you!)
 
 # Dinner (Saturday, 31 Jan)
@@ -16,4 +17,5 @@ NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer 
 
 - Mechiel Lukkien, mechiel@ueber.net
 - Arnt Gulbrandsen, arnt@gulbrandsen.priv.no
+- Ben Bucksch
 - ... (you!)
