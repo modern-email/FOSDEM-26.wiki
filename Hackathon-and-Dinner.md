@@ -10,6 +10,7 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Arnt Gulbrandsen, arnt@gulbrandsen.priv.no
 - Ben Bucksch
 - Hans-J. Happel
+- Mauro De Gennaro
 - ... (you!)
 
 # Dinner (Saturday, 31 Jan)
@@ -20,4 +21,6 @@ NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer 
 - Arnt Gulbrandsen, arnt@gulbrandsen.priv.no
 - Ben Bucksch
 - Hans-J. Happel
+- Mauro De Gennaro
+- Ricardo Signes
 - ... (you!)
