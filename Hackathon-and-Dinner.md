@@ -11,6 +11,7 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Ben Bucksch
 - Hans-J. Happel
 - Mauro De Gennaro
+- Neal H. Walfield
 - ... (you!)
 
 # Dinner (Saturday, 31 Jan)
