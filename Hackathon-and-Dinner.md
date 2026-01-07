@@ -24,4 +24,5 @@ NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer 
 - Hans-J. Happel
 - Mauro De Gennaro
 - Ricardo Signes
+- Aleksandr Stankevič
 - ... (you!)
