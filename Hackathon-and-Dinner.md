@@ -12,6 +12,8 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Hans-J. Happel
 - Mauro De Gennaro
 - Neal H. Walfield
+- Carsten Rosenberg
+- Manu Zurmuehl
 - ... (you!)
 
 # Dinner (Saturday, 31 Jan)
@@ -25,4 +27,6 @@ NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer 
 - Mauro De Gennaro
 - Ricardo Signes
 - Aleksandr Stankevič
+- Carsten Rosenberg
+- Manu Zurmuehl
 - ... (you!)
