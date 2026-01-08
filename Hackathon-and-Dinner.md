@@ -15,6 +15,7 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Carsten Rosenberg
 - Manu Zurmuehl
 - Peter Wienemann
+- Benoit Tellier
 - ... (you!)
 
 # Dinner (Saturday, 31 Jan)
@@ -31,4 +32,5 @@ NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer 
 - Carsten Rosenberg
 - Manu Zurmuehl
 - Peter Wienemann
+- Benoit Tellier
 - ... (you!)
