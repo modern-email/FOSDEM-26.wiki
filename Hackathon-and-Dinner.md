@@ -33,4 +33,5 @@ NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer 
 - Manu Zurmuehl
 - Peter Wienemann
 - Benoit Tellier
+- Jens Erat
 - ... (you!)
