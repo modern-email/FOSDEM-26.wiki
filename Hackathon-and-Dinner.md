@@ -16,6 +16,7 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Manu Zurmuehl
 - Peter Wienemann
 - Benoit Tellier
+- Pascal Bleser, pbleser@opencloud.eu
 - ... (you!)
 
 # Dinner (Saturday, 31 Jan)
