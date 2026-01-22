@@ -17,6 +17,7 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Peter Wienemann
 - Benoit Tellier
 - Pascal Bleser, pbleser@opencloud.eu
+- [Marcus Bointon](@Synchro)
 - ... (you!)
 
 # Dinner (Saturday, 31 Jan)
@@ -35,4 +36,5 @@ NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer 
 - Peter Wienemann
 - Benoit Tellier
 - Jens Erat
+- [Marcus Bointon](@Synchro)
 - ... (you!)
