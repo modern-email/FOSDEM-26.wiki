@@ -18,7 +18,7 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Benoit Tellier
 - Pascal Bleser, pbleser@opencloud.eu
 - [Marcus Bointon](@Synchro)
-- Bron Gondwana
+- Bron Gondwana (just the afternoon, arriving mid-morning)
 - ... (you!)
 
 # Dinner (Saturday, 31 Jan)
