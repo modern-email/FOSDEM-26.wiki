@@ -18,6 +18,7 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Benoit Tellier
 - Pascal Bleser, pbleser@opencloud.eu
 - [Marcus Bointon](@Synchro)
+- Bron Gondwana
 - ... (you!)
 
 # Dinner (Saturday, 31 Jan)
@@ -37,4 +38,5 @@ NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer 
 - Benoit Tellier
 - Jens Erat
 - [Marcus Bointon](@Synchro)
+- Bron Gondwana
 - ... (you!)
