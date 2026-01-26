@@ -15,7 +15,7 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Carsten Rosenberg
 - Manu Zurmuehl
 - Peter Wienemann
-- Benoit Tellier
+- Benoit Tellier (arrival 10am30)
 - Pascal Bleser, pbleser@opencloud.eu
 - [Marcus Bointon](@Synchro)
 - Bron Gondwana (just the afternoon, arriving mid-morning)
