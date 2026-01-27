@@ -48,6 +48,36 @@ Topics to explore:
 * Privacy and abuse resistance
 * Integration points with existing spam filtering pipelines
 
+
+# SML
+
+## Data format for answers/replies
+
+E.g. poll, meeting time poll, and similar use cases.
+
+With SML, we can send data as part of the email. But we don't want to send an email for every reply of a poll, and every revision of it. So, we can use an HTTP REST server. The original sender (organizer) of the poll sends the SML JSON for the poll by email, but also uploads the same JSON as file to an HTTP REST server, and gets a URL back. The URL is then included as update URL in the SML sent in the email. The recipients can pull updates from that URL, e.g. when the email is being opened, or when the user interacts with the poll.
+
+The answers can also be posted via HTTP PUT. The PUT URL itself acts as password and is world-writable to everybody who has the URL. The sender creates a different URL for each recipient, and sends a different variant of the email to each recipient, so each person sees only "his" HTTP PUT URL, and the generic update pull/GET URL. There is a special "directory" URL that you can HTTP GET and you get an array or map of all the JSON files below, which allows to get all updates from everybody in a single HTTP GET. That includes the JSON that each participant uploaded. So, you get original SML JSON + one SML JSON per participant.
+
+Now, the question is? How do we merge them. Options:
+1. Mail client treats them as separate JSON sniplets, and "knows" in the usecase logic where the answers belong and how to interpret them.
+2. SML schema logic. In the SML schema for a given use case, there is a property somewhere in the object structure which holds the answers. The sender puts placeholders for each recipient in the original SML, and marks each of the placeholders with metadata, so that the client knows a) where the answer goes and b) which of the placeholders is intended for the recipient. Nonetheless, the answers are posted (in the wire format) as separate files (or in the top-level JSON array or map), and some generic code in the mail client puts them back into their place, as marked by the placeholders and their meta data. This would be done in a generic way, not in the custom code for each use case.
+3. Server merges. Similar to option 2, but the merging is done on the server side. (Not recommended - I prefer simple stupid servers, only slightly smarter than S3 or WebDAV.)
+
+## Data format for answers, via email
+
+If for the use case it makes sense to answer by email, not HTTP, how do we structure the JSON? Same question as previous for HTTP.
+
+## schema.org
+
+For many use cases, we need schemas that are not defined by schema.org
+
+Options:
+1. Do we try to work with schema.org ? What if they don't accept our changes? Or they are too slow?
+2. Do we make our own registry and namespace? (Avoids problems in 1., but creates project overhead, and 2 namespaces.)
+3. Do we make our own schemas and mark it as "https://schema.org", even though it wasn't (yet) defined there?
+
+
 # Add Your Idea Below ⬇️
 
 
