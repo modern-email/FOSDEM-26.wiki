@@ -1,10 +1,8 @@
-# Hackathon Topic Ideas
-
 Bienvenue in Brussel! This page collects **topic ideas for the Modern Email Hackathon**.
 
 All participants are invited to **add their own proposals** to this list.  During the hackathon, the ideas that receive the most interest and votes will be prioritized for focused discussion and hands-on exploration (and, where possible, implementation).
 
-## SASL Mechanism for OpenID Connect (OIDC): Do we need this?
+# SASL Mechanism for OpenID Connect (OIDC): Do we need this?
 
 There is [RFC 6616](https://datatracker.ietf.org/doc/html/rfc6616), which standardizes a SASL mechanism for the *original* OpenID protocol. However, modern deployments have largely moved to **OpenID Connect (OIDC)**. Self-hosters and operators increasingly rely on centralized OIDC identity providers for authentication across services, including email. Today, this often means using the `OAUTHBEARER` SASL mechanism, which typically carries an **opaque access token**.
 
@@ -20,11 +18,11 @@ Questions to explore:
 * Would a dedicated SASL mechanism for OIDC (with well-defined identity claims) improve interoperability?
 * How could such a mechanism balance privacy, security, and simplicity?
 
-## Collaborative Spam Filtering
+# Collaborative Spam Filtering
 
 Brainstorming ideas for a **centralized or federated collaborative spam filtering system** for email servers. This proposal has two complementary parts:
 
-### Part 1: Modern Fuzzy Hashing for Spam Detection
+## Part 1: Modern Fuzzy Hashing for Spam Detection
 
 Implement collaborative spam detection using **modern fingerprinting and fuzzy hashing algorithms**, similar in spirit to Pyzor but updated with:
 
@@ -32,7 +30,7 @@ Implement collaborative spam detection using **modern fingerprinting and fuzzy h
 * More robust similarity detection
 * Privacy-preserving submissions
 
-### Part 2: Intent-Aware Machine Learning Model
+## Part 2: Intent-Aware Machine Learning Model
 
 Design a shared ML model that understands the **intent of an email** (e.g. promotional, phishing, transactional, personal) rather than relying mainly on word frequencies.
 
@@ -50,6 +48,6 @@ Topics to explore:
 * Privacy and abuse resistance
 * Integration points with existing spam filtering pipelines
 
-## Add Your Idea Below ⬇️
+# Add Your Idea Below ⬇️
 
 
