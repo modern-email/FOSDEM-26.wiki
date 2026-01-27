@@ -22,6 +22,8 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Zhivko Vasilev, zhivko.vassilev@mailtemi.com (arriving mid-morning)
 - ... (you!)
 
+Please submit [Hackathon topic ideas](https://github.com/modern-email/FOSDEM-26/wiki/Hackathon-Topic-Ideas)!
+
 # Dinner (Saturday, 31 Jan)
 
 NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer so we can update the reservation.
