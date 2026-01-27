@@ -2,7 +2,7 @@ Bienvenue in Brussel! This page collects **topic ideas for the Modern Email Hack
 
 All participants are invited to **add their own proposals** to this list.  During the hackathon, the ideas that receive the most interest and votes will be prioritized for focused discussion and hands-on exploration (and, where possible, implementation).
 
-# SASL Mechanism for OpenID Connect (OIDC): Do we need this?
+# OIDC SASL Mechanism: Do we need this?
 
 There is [RFC 6616](https://datatracker.ietf.org/doc/html/rfc6616), which standardizes a SASL mechanism for the *original* OpenID protocol. However, modern deployments have largely moved to **OpenID Connect (OIDC)**. Self-hosters and operators increasingly rely on centralized OIDC identity providers for authentication across services, including email. Today, this often means using the `OAUTHBEARER` SASL mechanism, which typically carries an **opaque access token**.
 
