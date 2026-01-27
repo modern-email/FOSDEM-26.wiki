@@ -40,4 +40,5 @@ NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer 
 - Jens Erat
 - [Marcus Bointon](@Synchro)
 - Bron Gondwana
+- Marco Frey
 - ... (you!)
