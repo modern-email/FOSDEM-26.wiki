@@ -100,14 +100,14 @@ Microsoft Teams tries to unify chat and files (Sharepoint), but doesn't do a gre
 ## Challenges to solve
 
 1. Assuming the user selects a group as recipient in the UI, how do we express that group in the email?
-  * Option 1: Group addresses [RFC 2822 A.1.3](https://datatracker.ietf.org/doc/html/rfc2822#appendix-A.1.3) - Do email clients support that or choke on it?
-  * Option 2: New header `Groups:`, working like `To:` - would work only for supporting email clients
+   * Option 1: Group addresses [RFC 2822 A.1.3](https://datatracker.ietf.org/doc/html/rfc2822#appendix-A.1.3) - Do email clients support that or choke on it?
+   * Option 2: New header `Groups:`, working like `To:` - would work only for supporting email clients
 2. Assuming the user selects a project in the UI, how do we express the "Project" in the email?
-  * Option 1: New header `Project: Traffic light rehaul <lights-rehaul@projects.example.com>`, same syntax as `To:`
+   * Option 1: New header `Project: Traffic light rehaul <lights-rehaul@projects.example.com>`, same syntax as `To:`
 3. How do we express the projects and groups in file sharing (OpenCloud, NextCloud)? We need to:
- 1. Create a folder for each project. Where?
- 2. Add meta-data to the folder, so mark it as the root folder for that project "Traffic light rehaul <lights-rehaul@projects.example.com>"
- 3. Create a group in the user management, and add the same people as in the emails (internal and external), and grant that group access to the folder created above.
+   1. Create a folder for each project. Where?
+   2. Add meta-data to the folder, so mark it as the root folder for that project "Traffic light rehaul <lights-rehaul@projects.example.com>"
+   3. Create a group in the user management, and add the same people as in the emails (internal and external), and grant that group access to the folder created above.
 4. In XMPP and matrix, need to create a chat room, and add the same people as members there. Add meta-data that it belongs to this project, so that the client can discover this chat room (or rooms) for a given project. This is then similar to Teams "channels" (chat rooms, multiple) belonging to a "team" (group people).
 
 # Add Your Idea Below ⬇️
