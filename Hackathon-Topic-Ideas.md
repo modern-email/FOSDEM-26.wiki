@@ -49,13 +49,15 @@ Topics to explore:
 * Integration points with existing spam filtering pipelines
 
 
-# SML
+# Structured email (SML) responses
+
+[Intro SML](https://structured.email)
 
 ## Data format for answers/replies
 
 E.g. poll, meeting time poll, and similar use cases.
 
-With SML, we can send data as part of the email. But we don't want to send an email for every reply of a poll, and every revision of it. So, we can use an HTTP REST server. The original sender (organizer) of the poll sends the SML JSON for the poll by email, but also uploads the same JSON as file to an HTTP REST server, and gets a URL back. The URL is then included as update URL in the SML sent in the email. The recipients can pull updates from that URL, e.g. when the email is being opened, or when the user interacts with the poll.
+With SML, we can send data as part of the email. But we don't want to send an email for every reply of a poll, and every revision of it. So, we can use an [HTTP REST server](https://github.com/mustang-im/sml-http/). The original sender (organizer) of the poll sends the SML JSON for the poll by email, but also uploads the same JSON as file to an HTTP REST server, and gets a URL back. The URL is then included as update URL in the SML sent in the email. The recipients can pull updates from that URL, e.g. when the email is being opened, or when the user interacts with the poll.
 
 The answers can also be posted via HTTP PUT. The PUT URL itself acts as password and is world-writable to everybody who has the URL. The sender creates a different URL for each recipient, and sends a different variant of the email to each recipient, so each person sees only "his" HTTP PUT URL, and the generic update pull/GET URL. There is a special "directory" URL that you can HTTP GET and you get an array or map of all the JSON files below, which allows to get all updates from everybody in a single HTTP GET. That includes the JSON that each participant uploaded. So, you get original SML JSON + one SML JSON per participant.
 
