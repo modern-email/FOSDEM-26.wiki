@@ -112,6 +112,14 @@ Microsoft Teams tries to unify chat and files (Sharepoint), but doesn't do a gre
    3. Create a group in the user management, and add the same people as in the emails (internal and external), and grant that group access to the folder created above.
 4. In XMPP and matrix, need to create a chat room, and add the same people as members there. Add meta-data that it belongs to this project, so that the client can discover this chat room (or rooms) for a given project. This is then similar to Teams "channels" (chat rooms, multiple) belonging to a "team" (group people).
 
-# Add Your Idea Below ⬇️
+# JMAP Contacts
 
+(minor/short, details can be on mailing list)
+
+Missing properties:
+* Chat accounts of contact (chat system, and user ID, e.g. "xmmp" + "ben@jabber.example.com" or "matrix" + "@benbu:matrix.org" or "whatsapp" + "+1-650-555-1234")
+* Group memberships
+* PGP and S/MIME keys, their origin/trust-level etc.
+
+# Add Your Idea Below ⬇️
 
