@@ -82,7 +82,15 @@ Options:
 ## Idea
 Office workers work with people, but usually in groups, and in projects. They have objectives (= projects), and work with other people - internally and externally - (= a group) on these projects. If we bring these concepts to the forefront of the software, we can improve people's workflows and efficiency. For example, we can create folders or virtual folders for each project, so that the user can easily find emails related to that project.
 
-In email, these "groups" are usually just a list of email recipients (`To`s/`CC`s). In some cases mailling lists, but that's rather rare. However, the group communicates about a project also in chat (at least internally), and exchanges files.
+## Current situation
+
+In email, these "groups" are usually just a list of email recipients (`To`s/`CC`s). In some cases mailling lists, but that's rather rare.
+
+However, the group communicates about a project in email, in chat (at least internally), via files, and in meetings, and often also in job-specific apps (CRM, database, etc.). All these are currently mostly separate. This leads to cognitive load and stress for office workers ("busy work").
+
+Microsoft Teams tries to unify chat and files (Sharepoint), but doesn't do a great job in the UI, and email is still separate.
+
+## Advantage
 
 * The user can navigate from the email to the files to the chat of the same project, without having to re-find the project every time.
 * Keeps things tidy: All files related to this project will be in the same folder on the file share, and everybody has access. It will be easy to find these files.
