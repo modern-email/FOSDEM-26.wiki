@@ -84,7 +84,8 @@ Office workers work with people, but usually in groups, and in projects. They ha
 
 In email, these "groups" are usually just a list of email recipients (`To`s/`CC`s). In some cases mailling lists, but that's rather rare. However, the group communicates about a project also in chat (at least internally), and exchanges files.
 
-* Keeps things tidy: All files related to this project will be in the same folder on the file share, and everybody has access. It will be easy to find these files. And the applications can allow to navigate from the email to the files to the chat of the same project, without having to re-find it every time.
+* The user can navigate from the email to the files to the chat of the same project, without having to re-find the project every time.
+* Keeps things tidy: All files related to this project will be in the same folder on the file share, and everybody has access. It will be easy to find these files.
 * The group and/or project also needs to exist in those other apps (chat and file share), and the list of people who have access (the group) should be the same for all apps, otherwise there's constant manual maintenance or friction when somebody doesn't have access.
 * It also allows to tighten up access: When emailing files, we don't have to include a world-readable link to a file, but can restrict access to those people in the group for the project.
 
