@@ -68,15 +68,38 @@ Now, the question is? How do we merge them. Options:
 
 If for the use case it makes sense to answer by email, not HTTP, how do we structure the JSON? Same question as previous for HTTP.
 
-## schema.org
+## Where to define the new schemas
 
-For many use cases, we need schemas that are not defined by schema.org
+For many use cases, we need schemas that are not yet defined by [schema.org](https://schema.org)
 
 Options:
 1. Do we try to work with schema.org ? What if they don't accept our changes? Or they are too slow?
 2. Do we make our own registry and namespace? (Avoids problems in 1., but creates project overhead, and 2 namespaces.)
 3. Do we make our own schemas and mark it as "https://schema.org", even though it wasn't (yet) defined there?
 
+# Groups and projects
+
+## Idea
+Office workers work with people, but usually in groups, and in projects. They have objectives (= projects), and work with other people - internally and externally - (= a group) on these projects. If we bring these concepts to the forefront of the software, we can improve people's workflows and efficiency. For example, we can create folders or virtual folders for each project, so that the user can easily find emails related to that project.
+
+In email, these "groups" are usually just a list of email recipients (`To`s/`CC`s). In some cases mailling lists, but that's rather rare. However, the group communicates about a project also in chat (at least internally), and exchanges files.
+
+* Keeps things tidy: All files related to this project will be in the same folder on the file share, and everybody has access. It will be easy to find these files. And the applications can allow to navigate from the email to the files to the chat of the same project, without having to re-find it every time.
+* The group and/or project also needs to exist in those other apps (chat and file share), and the list of people who have access (the group) should be the same for all apps, otherwise there's constant manual maintenance or friction when somebody doesn't have access.
+* It also allows to tighten up access: When emailing files, we don't have to include a world-readable link to a file, but can restrict access to those people in the group for the project.
+
+## Challenges to solve
+
+1. Assuming the user selects a group as recipient in the UI, how do we express that group in the email?
+  * Option 1: Group addresses [RFC 2822 A.1.3](https://datatracker.ietf.org/doc/html/rfc2822#appendix-A.1.3) - Do email clients support that or choke on it?
+  * Option 2: New header `Groups:`, working like `To:` - would work only for supporting email clients
+2. Assuming the user selects a project in the UI, how do we express the "Project" in the email?
+  * Option 1: New header `Project: Traffic light rehaul <lights-rehaul@projects.example.com>`, same syntax as `To:`
+3. How do we express the projects and groups in file sharing (OpenCloud, NextCloud)? We need to:
+ 1. Create a folder for each project. Where?
+ 2. Add meta-data to the folder, so mark it as the root folder for that project "Traffic light rehaul <lights-rehaul@projects.example.com>"
+ 3. Create a group in the user management, and add the same people as in the emails (internal and external), and grant that group access to the folder created above.
+4. In XMPP and matrix, need to create a chat room, and add the same people as members there. Add meta-data that it belongs to this project, so that the client can discover this chat room (or rooms) for a given project. This is then similar to Teams "channels" (chat rooms, multiple) belonging to a "team" (group people).
 
 # Add Your Idea Below ⬇️
 
