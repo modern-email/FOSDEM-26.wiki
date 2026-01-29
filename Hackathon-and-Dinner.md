@@ -44,4 +44,5 @@ NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer 
 - Bron Gondwana
 - Marco Frey
 - Robert Stepanek
+- Vsevolod Stakov
 - ... (you!)
