@@ -45,4 +45,5 @@ NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer 
 - Marco Frey
 - Robert Stepanek
 - Vsevolod Stakov
+- Alexey Melnikov
 - ... (you!)
