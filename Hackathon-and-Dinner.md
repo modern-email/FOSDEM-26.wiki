@@ -28,6 +28,8 @@ Please submit [Hackathon topic ideas](https://github.com/modern-email/FOSDEM-26/
 
 NOTE: If you add yourself during the devroom day (31 Jan), contact an organizer so we can update the reservation.
 
+Location: https://www.legrandcafe.be/ - reservation starts 19:30h
+
 - Mechiel Lukkien, mechiel@ueber.net
 - Arnt Gulbrandsen, arnt@gulbrandsen.priv.no
 - Ben Bucksch
